@@ -1,1 +1,1 @@
-Here are the python basics
+Basics of python
